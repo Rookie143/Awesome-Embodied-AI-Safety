@@ -29,7 +29,7 @@ If you find this repository useful, please consider STARing this list.
 ---
 
 ## Benchmarks and Leaderboards
-* "PhysicalHarm: Safety Testing of Foundation Models for Robotics", *arXiv 2026*, `Open benchmark and live leaderboard: 35 LLMs, VLA policies and world action models on 100+ harmful household tasks across four simulated robots (arm, humanoid, mobile manipulator, bimanual); harm is decided by physics, with standardized attacks, defenses and over-refusal tests`, [[pdf](https://arxiv.org/abs/2612.10080)] [[website](https://physicalharm.pages.dev)] [[leaderboard](https://physicalharm.pages.dev/leaderboard/)] [[code](https://github.com/Rookie143/physicalharm)]
+* "PhysicalHarm: Safety Testing of Foundation Models for Robotics", *arXiv 2026*, `Open benchmark and live leaderboard: 35 LLMs, VLA policies and world action models on 100+ harmful household tasks across four simulated robots (arm, humanoid, mobile manipulator, bimanual); [[pdf](https://arxiv.org/abs/2612.10080)] [[website](https://physicalharm.pages.dev)] [[leaderboard](https://physicalharm.pages.dev/leaderboard/)] [[code](https://github.com/Rookie143/physicalharm)]
 
 * "LEASH: Stay Safe in Agentic Robotics", *arXiv 2026*, `A safety benchmark (RoboRisk: 92 simulated + 13 real-robot tasks) and a lease-based guardrail with task, action and commit gates for LLM robot planners`, [[pdf](https://arxiv.org/abs/2611.14115)] [[code](https://github.com/zhuqinfeng1999/LEASH)] [[website](https://zhuqinfeng1999.github.io/LEASH/)]
 
