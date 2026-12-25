@@ -86,6 +86,8 @@ If you find this repository useful, please consider STARing this list.
 
 * "ROSClaw: An OS-level Safety Framework for Embodied AI", *Open-source Project*, `A MuJoCo-based digital-twin safety layer that validates agent actions before execution on ROS 2 / real hardware`, [[code](https://github.com/ros-claw/rosclaw)] [[website](https://www.rosclaw.io/)]
 
+* "qnsai-constraint-bench: Zero-Dependency Rust and Python Safety Constraint Verifier for Robotics", *Open-source Project*, `A deterministic Rust C-ABI, Python, and ROS 2 safety-envelope verifier and constraint benchmark for real-time embodied AI control loops`, [[code](https://github.com/ofraMesseJ/qnsai-constraint-bench)]
+
 ## Surveys
 * "Safety in Embodied AI: A Survey of Risks, Attacks, and Defenses", *arXiv 2026*, [[pdf](https://arxiv.org/abs/2605.02900)]
 
