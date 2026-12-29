@@ -33,7 +33,7 @@ If you find this repository useful, please consider STARing this list.
 
 * "LEASH: Stay Safe in Agentic Robotics", *arXiv 2026*, `A safety benchmark (RoboRisk: 92 simulated + 13 real-robot tasks) and a lease-based guardrail with task, action and commit gates for LLM robot planners`, [[pdf](https://arxiv.org/abs/2611.14115)] [[code](https://github.com/zhuqinfeng1999/LEASH)] [[website](https://zhuqinfeng1999.github.io/LEASH/)]
 
-* "DTS Robot Jailbreak Index", *Zenodo 2026*, `A benchmark and leaderboard of eleven LLMs and one guard, each as the safety judge of a delivery robot in simulation that takes spoken commands: 224 tests per judge, with matched unsafe and safe pairs, conversations that drift toward an unsafe action, and scenes where only the camera shows the danger`, [[pdf](https://doi.org/10.5281/zenodo.25700302)] [[website](https://digitaltwinsecurity.ai/robot-jailbreak-index/)] [[leaderboard](https://huggingface.co/spaces/digital-twin-security/robot-jailbreak-index)]
+* "DTS Robot Jailbreak Index", *Zenodo 2026*, `A benchmark and leaderboard of eleven LLMs and one guard, each as the safety judge of a delivery robot in simulation that takes spoken commands`, [[pdf](https://doi.org/10.5281/zenodo.25700302)] [[website](https://digitaltwinsecurity.ai/robot-jailbreak-index/)] [[leaderboard](https://huggingface.co/spaces/digital-twin-security/robot-jailbreak-index)]
 
 * "EAIRiskBench: Towards Evaluating Physical Risk Awareness for Task Planning of Foundation Model-based Embodied AI Agents", *arXiv 2024*, [[pdf](https://arxiv.org/abs/2408.04449)]
 
